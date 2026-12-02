@@ -1,16 +1,62 @@
-## Hi there 👋
 
-<!--
-**talithadebarros/talithadebarros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+## TALITHA DE BARROS FERREIRA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### LOGÍSTICA | ANÁLISE DE DADOS | TECNOLOGIA
+
+Estudante de Logística na FATEC São José dos Campos
+
+</div>
+
+---
+
+<h2> Sobre mim </h2>
+
+Sou estudante de Logística na Faculdade de Tecnologia de São José dos Campos (FATEC).
+
+Tenho interesse em gestão de processos, análise de dados, planejamento logístico e tecnologia aplicada à tomada de decisões.
+
+Este espaço reúne projetos, experiências e conhecimentos desenvolvidos ao longo da minha trajetória acadêmica e profissional.
+
+---
+
+<h2> Projetos em destaque </h2>
+
+### 01. Mapeamento do Ecossistema Industrial e de Serviços de São José dos Campos
+
+Projeto Integrador desenvolvido na FATEC, com foco na análise do cenário industrial e de serviços do município.
+
+**Desenvolvimento:**
+- Tratamento e organização da base de dados RAIS.
+- Análise de indicadores econômicos e de emprego.
+- Construção de dashboard interativo.
+- Análise da distribuição dos setores econômicos.
+
+**Tecnologias:** Power BI · Python · RAIS
+
+---
+
+<h2> Ferramentas e Tecnologias </h2>
+
+- Microsoft Excel
+- Power BI
+- Python
+- Google Colab
+- GitHub
+
+---
+
+<h2> Formação Academica </h2>
+
+**Tecnologia em Logística**
+
+Faculdade de Tecnologia de São José dos Campos — FATEC.
+
+---
+
+<h2> CONTATO </h2>
+
+[LinkedIn](https://www.linkedin.com/in/talitha-de-barros-ferreira-213740309)
+
+[E-mail](mailto:talithabarrosf@gmail.com)
