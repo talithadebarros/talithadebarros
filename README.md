@@ -55,7 +55,7 @@ Faculdade de Tecnologia de São José dos Campos — FATEC.
 
 ---
 
-<h2> CONTATO </h2>
+<h2> Contato </h2>
 
 [LinkedIn](https://www.linkedin.com/in/talitha-de-barros-ferreira-213740309)
 
