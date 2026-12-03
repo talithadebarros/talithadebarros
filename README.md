@@ -21,6 +21,17 @@ Este espaço reúne projetos, experiências e conhecimentos desenvolvidos ao lon
 
 ---
 
+## Conhecimentos e ferramentas
+
+- **Power BI:** criação e visualização de dashboards.
+- **Microsoft Excel:** organização e análise de dados.
+- **Análise de dados:** interpretação de informações e indicadores.
+- **Logística:** conhecimentos acadêmicos sobre processos e operações logísticas.
+- **GitHub:** organização e documentação de projetos.
+
+---
+
+
 <h2> Projetos em destaque </h2>
 
 ### 01. Mapeamento do Ecossistema Industrial e de Serviços de São José dos Campos
@@ -37,15 +48,7 @@ Projeto Integrador desenvolvido em equipe pela SMARTCHAIN, na FATEC São José d
 
 **[Acessar repositório do projeto no GitHub](https://github.com/talithadebarros/API-1-Semestre-SMARTCHAIN)**
 
----
 
-## Conhecimentos e ferramentas
-
-- **Power BI:** criação e visualização de dashboards.
-- **Microsoft Excel:** organização e análise de dados.
-- **Análise de dados:** interpretação de informações e indicadores.
-- **Logística:** conhecimentos acadêmicos sobre processos e operações logísticas.
-- **GitHub:** organização e documentação de projetos.
 
 ---
 
