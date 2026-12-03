@@ -21,6 +21,14 @@ Este espaço reúne projetos, experiências e conhecimentos desenvolvidos ao lon
 
 ---
 
+## Áreas de interesse
+
+![Logística](https://img.shields.io/badge/Logística-1E293B?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-1E293B?style=for-the-badge&logo=powerbi&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-1E293B?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Análise de Dados](https://img.shields.io/badge/Análise_de_Dados-1E293B?style=for-the-badge)
+![Tecnologia](https://img.shields.io/badge/Tecnologia-1E293B?style=for-the-badge)
+
 ## Conhecimentos e ferramentas
 
 - **Power BI:** criação e visualização de dashboards.
@@ -66,3 +74,4 @@ Faculdade de Tecnologia de São José dos Campos — FATEC.
 **Talitha de Barros Ferreira Santos**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talitha-de-barros-ferreira-213740309) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/talithadebarros-ux) 
+
