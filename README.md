@@ -29,6 +29,7 @@ Este espaço reúne projetos, experiências e conhecimentos desenvolvidos ao lon
 - **Logística:** conhecimentos acadêmicos sobre processos e operações logísticas.
 - **GitHub:** organização e documentação de projetos.
 
+
 ---
 
 
