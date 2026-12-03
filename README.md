@@ -1,13 +1,4 @@
-
-<div align="center">
-
-## TALITHA DE BARROS FERREIRA
-
-### LOGÍSTICA | ANÁLISE DE DADOS | TECNOLOGIA
-
-Estudante de Logística na FATEC São José dos Campos
-
-</div>
+<img width="1280" height="426" alt="image" src="https://github.com/user-attachments/assets/c30ef639-1156-463d-b2c2-5d6b0694c11c" />
 
 ---
 
