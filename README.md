@@ -25,7 +25,7 @@ Este espaço reúne projetos, experiências e conhecimentos desenvolvidos ao lon
 
 ### 01. Mapeamento do Ecossistema Industrial e de Serviços de São José dos Campos
 
-Projeto Integrador desenvolvido na FATEC, com foco na análise do cenário industrial e de serviços do município.
+Projeto Integrador desenvolvido em equipe pela SMARTCHAIN, na FATEC São José dos Campos, com foco no mapeamento e na análise do cenário industrial e de serviços da região.
 
 **Desenvolvimento:**
 - Tratamento e organização da base de dados RAIS.
@@ -34,6 +34,8 @@ Projeto Integrador desenvolvido na FATEC, com foco na análise do cenário indus
 - Análise da distribuição dos setores econômicos.
 
 **Tecnologias:** Power BI · Python · RAIS
+
+**[Acessar repositório do projeto no GitHub](https://github.com/talithadebarros/API-1-Semestre-SMARTCHAIN)**
 
 ---
 
