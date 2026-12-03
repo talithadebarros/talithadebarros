@@ -39,13 +39,13 @@ Projeto Integrador desenvolvido em equipe pela SMARTCHAIN, na FATEC São José d
 
 ---
 
-<h2> Ferramentas e Tecnologias </h2>
+## Conhecimentos e ferramentas
 
-- Microsoft Excel
-- Power BI
-- Python
-- Google Colab
-- GitHub
+- **Power BI:** criação e visualização de dashboards.
+- **Microsoft Excel:** organização e análise de dados.
+- **Análise de dados:** interpretação de informações e indicadores.
+- **Logística:** conhecimentos acadêmicos sobre processos e operações logísticas.
+- **GitHub:** organização e documentação de projetos.
 
 ---
 
